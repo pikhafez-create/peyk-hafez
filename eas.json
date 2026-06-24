@@ -1,12 +1,14 @@
 {
+  "cli": {
+    "appVersionSource": "remote"
+  },
   "build": {
-    "development": {
-      "developmentClient": true,
-      "distribution": "internal"
-    },
     "production": {
       "android": {
         "buildType": "apk"
+      },
+      "env": {
+        "EXPO_USE_DEV_SERVER": "false"
       }
     }
   }
