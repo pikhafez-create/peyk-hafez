@@ -3,7 +3,7 @@ import { View, Text } from "react-native";
 import MapView, { Marker, Polyline } from "react-native-maps";
 import { supabase } from "../../../lib/supabase";
 import { subscribeDriverLocation } from "../../../services/liveDriverLocation";
-import { getDistance, estimateETA } from "../../../utils/geo";
+import { getDistance, estimateETA } from "../../utils/geo";
 
 export default function TrackingMap({ route }: any) {
   const { driverId } = route.params;
